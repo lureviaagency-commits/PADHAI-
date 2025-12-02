@@ -1,0 +1,7 @@
+{
+  "name": "Padh AI",
+  "description": "A futuristic, premium educational AI platform featuring multilingual voice tutoring, 3D interactive learning, and adaptive curriculum.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
